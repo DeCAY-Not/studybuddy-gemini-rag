@@ -1,0 +1,11 @@
+# Ignore local data and cached embeddings
+data/
+storage/
+
+# Ignore Python cache
+__pycache__/
+.pytest_cache/
+
+# Ignore virtual environments if you used one
+venv/
+.venv/
